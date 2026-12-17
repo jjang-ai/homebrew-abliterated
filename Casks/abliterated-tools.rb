@@ -2,7 +2,7 @@
 
 cask "abliterated-tools" do
   version "0.1.0"
-  sha256 "6dbd133630dea70ea7c257f26f60ec75a3f279e4dbf158ddcb99e096eb02a2f1"
+  sha256 "ac299cf200b844f9b07e649caf6b6854bef980ba395ea997c8e8b4293fb5fac4"
 
   url "https://abliterated.tools/downloads/abliterated.tools-#{version}-arm64.dmg"
   name "abliterated.tools"
